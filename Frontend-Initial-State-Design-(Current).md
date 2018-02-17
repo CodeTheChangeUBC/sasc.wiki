@@ -33,14 +33,14 @@
             "phoneNumber": "from the user entry in the DB",
             "email": "from the user entry in the DB",
             "registered": "from the user entry in the DB"
-        }
+        },
         "error": "error message",
         "success": "success message"
     },
     "rooms": [{
         "humans": {
-            counsellor: "ID of counsellor",
-            user: "ID of user"
+            "counsellor": "ID of counsellor",
+            "user": "ID of user"
         },
         "messages": [{
             "ID": "from the message entry in the DB",
