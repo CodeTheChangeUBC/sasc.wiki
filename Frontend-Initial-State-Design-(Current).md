@@ -25,7 +25,7 @@
         "messages": "A list of message objects"
     }],
     "activeRoom": "id of the active room",
-    "smssettings": {
+    "smsSettings": {
         "sms": "sms settings object",
         "error": "errors pertainng to sms settings",
         "success": "success message"
