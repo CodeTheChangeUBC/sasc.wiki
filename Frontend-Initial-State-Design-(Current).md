@@ -2,13 +2,13 @@ Initial state design
 chat:
 - connected: whether a user is connected to the chat or not
 auth: 
-- error: If there are any authentication related errors present, the value is true
+- error: error message
 - authenticatedUser: boolean for when a user is authenticated
 - authenticatedCounsellor: boolean for when a counsellor
 - role: indicate counsellor or user
 - success: success message
 counsellor:
-- error: error message
+- error: If there are any counsellor related errors present, the value is true
 - success: success message
 rooms:
 - room:
@@ -31,5 +31,5 @@ user:
 	- success: success message
 smssettings:
 	- sms: sms settings object
-	- error: error message
+	- error: errors pertainng to sms settings
 	- success: success message
