@@ -14,17 +14,17 @@
         "error": "error message",
         "success": "success message"
     },
+    "user": {
+        "user": "user object",
+        "error": "error message",
+        "success": "success message"
+    },
     "rooms": [{
         "title": "The name of the group chat (Do we need this?)",
         "humans": "the user/counsellor pair in this chat",
         "messages": "A list of message objects"
     }],
     "activeRoom": "id of the active room",
-    "user": {
-        "user": "user object",
-        "error": "error message",
-        "success": "success message"
-    },
     "smssettings": {
         "sms": "sms settings object",
         "error": "errors pertainng to sms settings",
