@@ -5,9 +5,7 @@
     },
     "auth": {
         "error": "error message",
-        "authenticatedUser": "boolean for when a user is authenticated",
-        "authenticatedCounsellor": "boolean for when a counsellor",
-        "role": "indicate counsellor or user",
+        "role": "counsellor, user, or null if not authenticated",
         "success": "success message"
     },
     "counsellor": {
