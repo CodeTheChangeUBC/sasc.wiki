@@ -24,13 +24,11 @@ activeRoom:
 	- humans: the user/counsellor pair in this chat
 	- messages: A list of message objects
 
-
 counsellor:
 	- counsellor: counsellor object
 	- students: list of students
 	- error: error message
 	- success: success message
-
 
 user:
 	- user: user object
