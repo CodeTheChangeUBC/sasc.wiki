@@ -1,6 +1,6 @@
-Initial state design
 chat:
 - connected: whether a user is connected to the chat or not
+
 auth: 
 - error: error message
 - authenticatedUser: boolean for when a user is authenticated
