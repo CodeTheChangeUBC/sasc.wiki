@@ -31,6 +31,7 @@
     },
     "rooms": [{
         "roomID": "ID of room",
+        "sessionID": "ID of latest chat session",
         "humans": {
             "counsellor": "ID of counsellor",
             "user": "ID of user"
