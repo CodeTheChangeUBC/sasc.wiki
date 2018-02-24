@@ -30,7 +30,7 @@
         "registered": "from the user entry in the DB"
     },
     "rooms": [{
-        roomID: "ID of room",
+        "roomID": "ID of room",
         "humans": {
             "counsellor": "ID of counsellor",
             "user": "ID of user"
