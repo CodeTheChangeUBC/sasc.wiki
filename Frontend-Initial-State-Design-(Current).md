@@ -1,43 +1,36 @@
 ```json
 {
+    "status": {
+        "error": "error message",
+        "success": "success message",
+    },
     "chat": {
         "connected": "whether a user is connected to the chat or not"
     },
-    "auth": {
-        "error": "error message",
-        "role": "counsellor, user, or null if not authenticated",
-        "success": "success message"
-    },
+    "auth": "counsellor, user, or null if not authenticated",
     "counsellor": {
-        "counsellor": {
-            "ID": "from the counsellor entry in the DB",
-            "firstName": "from the counsellor entry in the DB",
-            "lastName": "from the counsellor entry in the DB",
-            "email": "from the counsellor entry in the DB"
-        },
+        "ID": "from the counsellor entry in the DB",
+        "firstName": "from the counsellor entry in the DB",
+        "lastName": "from the counsellor entry in the DB",
+        "email": "from the counsellor entry in the DB",
         "students": [{
             "ID": "from the user entry in the DB",
             "username": "from the user entry in the DB",
             "phoneNumber": "from the user entry in the DB"
-        }],
-        "error": "error message",
-        "success": "success message"
+        }]
     },
     "user": {
-        "user": {
-            "ID": "from the user entry in the DB",
-            "username": "from the user entry in the DB",
-            "nickname": "from the user entry in the DB",
-            "age": "from the user entry in the DB",
-            "gender": "from the user entry in the DB",
-            "phoneNumber": "from the user entry in the DB",
-            "email": "from the user entry in the DB",
-            "registered": "from the user entry in the DB"
-        },
-        "error": "error message",
-        "success": "success message"
+        "ID": "from the user entry in the DB",
+        "username": "from the user entry in the DB",
+        "nickname": "from the user entry in the DB",
+        "age": "from the user entry in the DB",
+        "gender": "from the user entry in the DB",
+        "phoneNumber": "from the user entry in the DB",
+        "email": "from the user entry in the DB",
+        "registered": "from the user entry in the DB"
     },
     "rooms": [{
+        roomID: "ID of room",
         "humans": {
             "counsellor": "ID of counsellor",
             "user": "ID of user"
@@ -54,15 +47,11 @@
         }]
     }],
     "activeRoom": "id of the active room",
-    "smsSettings": {
-        "sms": {
-            "email": "from the settings entry in the flat file",
-            "twilioPhoneNumber": "from the settings entry in the flat file",
-            "accountSid": "from the settings entry in the flat file",
-            "authToken": "from the settings entry in the flat file"
-        },
-        "error": "errors pertainng to sms settings",
-        "success": "success message"
+    "sms": {
+        "email": "from the settings entry in the flat file",
+        "twilioPhoneNumber": "from the settings entry in the flat file",
+        "accountSid": "from the settings entry in the flat file",
+        "authToken": "from the settings entry in the flat file"
     }
 }
 ```
