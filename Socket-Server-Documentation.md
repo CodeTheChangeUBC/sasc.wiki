@@ -18,7 +18,7 @@ The token should be a JWT token with the following payload data and JSON structu
 This will be subject to change after we add in the SMS features.
 
 
-### Client :: Student
+### Patient
 
 The following events will have listeners after the connection takes place. These are to be sent by the client when they're a student.
 
@@ -29,7 +29,7 @@ The following events will have listeners after the connection takes place. These
   "<MSG_STRING>"
 ```
 
-### Client :: Counselor
+### Counsellor
 
 The following events will have listeners after the connection takes place. These are to be sent by the client when they're a counselor.
 
