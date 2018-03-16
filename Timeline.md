@@ -1,5 +1,3 @@
-**March 15th**
-
 **March 22nd**
 * (Stephanie) User and counsellor accounts bug fix deadline
 * (Stephanie) Refactor active room
