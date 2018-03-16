@@ -3,6 +3,7 @@
 * (Stephanie) Refactor active room
 * (Stephanie) Refactor controllers/authentication.js and make sure it follows jslint deadline (low priority)
 * (Joe) Write the patient class
+* (Joe) Refactor front end
 
 **March 29th**
 * TBD
