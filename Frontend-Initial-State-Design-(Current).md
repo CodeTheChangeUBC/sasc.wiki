@@ -43,7 +43,6 @@
             "success": "success message",
         }
     },
-
     "room": {
         "activeRoom": "id of the active room",
         "rooms": [{
@@ -65,7 +64,6 @@
             }]
         }]
     },
-    
     "sms": {
         "sms": {
             "email": "from the settings entry in the flat file",
