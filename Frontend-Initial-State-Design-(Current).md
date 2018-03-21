@@ -43,25 +43,29 @@
             "success": "success message",
         }
     },
-    "rooms": [{
-        "roomID": "ID of room",
-        "sessionID": "ID of latest chat session",
-        "humans": {
-            "counsellor": "ID of counsellor",
-            "user": "ID of user"
-        },
-        "messages": [{
-            "ID": "from the message entry in the DB",
-            "sessionID": "from the message entry in the DB",
-            "messageTime": "from the message entry in the DB",
-            "counsellorID": "from the message entry in the DB",
-            "userID": "from the message entry in the DB",
-            "messageContent": "from the message entry in the DB",
-            "fromCounsellor": "from the message entry in the DB",
-            "fromTwilio": "from the message entry in the DB"
+
+    "room": {
+        "activeRoom": "id of the active room",
+        "rooms": [{
+            "roomID": "ID of room",
+            "sessionID": "ID of latest chat session",
+            "humans": {
+                "counsellor": "ID of counsellor",
+                "user": "ID of user"
+            },
+            "messages": [{
+                "ID": "from the message entry in the DB",
+                "sessionID": "from the message entry in the DB",
+                "messageTime": "from the message entry in the DB",
+                "counsellorID": "from the message entry in the DB",
+                "userID": "from the message entry in the DB",
+                "messageContent": "from the message entry in the DB",
+                "fromCounsellor": "from the message entry in the DB",
+                "fromTwilio": "from the message entry in the DB"
+            }]
         }]
-    }],
-    "activeRoom": "id of the active room",
+    },
+    
     "sms": {
         "sms": {
             "email": "from the settings entry in the flat file",
