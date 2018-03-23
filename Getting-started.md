@@ -1,3 +1,4 @@
+Please ensure your version of node.js is 8.0.0 or higher in order to support async-await.
 
 To install dependencies, inside the sasc folder run
 ``` 
