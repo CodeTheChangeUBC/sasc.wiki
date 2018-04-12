@@ -36,21 +36,21 @@ cd commons
 ```
 Ensure you have mysql installed locally. Create the development table sasc_dev_db by logging into mysql - `mysql -uroot` (`mysql -uroot -p` with password) - and then running
 ```
-create database sasc_dev_db;
+create database chat_dev_db;
 ```
-From here, create a user sasc which will have access to this db:
+From here, create a user 'chat' which will have access to this db:
 ```
-CREATE USER 'sasc'@'localhost';
+CREATE USER 'chat'@'localhost';
 ```
 And then give it the desired privileges: 
 ```
 GRANT ALL PRIVILEGES
-	-> ON sasc_dev_db.*
-	-> TO 'sasc'@'localhost';
+	-> ON chat_dev_db.*
+	-> TO 'chat'@'localhost';
 ``` 
 Now use the database:
 ```
-use sasc_dev_db
+use chat_dev_db
 ```
 Pull the tables from scripts.sql into the application:
 ```
